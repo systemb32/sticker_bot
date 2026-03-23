@@ -1,0 +1,12 @@
+.env
+data.json
+__pycache__/
+*.pyc
+*.pyo
+
+# Временные медиафайлы бота
+*.webm
+*.mp4
+*.webp
+*.gif
+tmp*
